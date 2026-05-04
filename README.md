@@ -43,3 +43,8 @@ soroban contract invoke \
 
 ## License
 MIT
+
+##Contract
+🔗 https://stellar.expert/explorer/testnet/tx/6cd2a3e8141f36f75e6aabd7c2b8cb18576ae5de4784a9dbdb19036d99824a4a
+🔗 https://lab.stellar.org/r/testnet/contract/CAVLEMOBGF3BTTMQTUI7Z52YRD5DLSK2ZQTNRDWKEBJMDIX5SW4TW3YH
+
